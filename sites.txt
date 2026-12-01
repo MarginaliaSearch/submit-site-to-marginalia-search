@@ -1509,6 +1509,12 @@ researchportal.port.ac.uk
 www.resuscitationjournal.com
 www.rfc-editor.org
 www.ri.cmu.edu
+rixl.com
+rixl.dev
+rixl.app
+rixl.us
+rixl.uk
+zipsy.app
 robertmarks.org
 robjhyndman.com
 robsparrow.com
