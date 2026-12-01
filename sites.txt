@@ -1213,12 +1213,6 @@ heritage.aviva.com
 www.heterogeneities.net
 highpeakspureearth.com
 history-computer.com
-rixl.com
-rixl.dev
-rixl.app
-rixl.us
-rixl.uk
-zipsy.app
 history.computer.org
 history.siam.org
 historynewsnetwork.org
@@ -1515,6 +1509,12 @@ researchportal.port.ac.uk
 www.resuscitationjournal.com
 www.rfc-editor.org
 www.ri.cmu.edu
+rixl.com
+rixl.dev
+rixl.app
+rixl.us
+rixl.uk
+zipsy.app
 robertmarks.org
 robjhyndman.com
 robsparrow.com
