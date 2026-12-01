@@ -1192,6 +1192,7 @@ gwern.net
 www.hadleylab.org
 hai.stanford.edu
 hajim.rochester.edu
+somewatson.com
 hakirah.org
 www.handpapermaking.org
 www.harpsichord.org.uk
