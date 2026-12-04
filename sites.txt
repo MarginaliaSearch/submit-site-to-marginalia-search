@@ -440,6 +440,7 @@ shellfish.racing
 farhang.im
 tylenol.goeshard.org
 goeshard.neocities.org
+oldteamspeak.retrospection.jp.net/community/forum/forum.php
 bnw.pages.dev
 forum.bladerunners.net
 propagandahat.com
@@ -2052,7 +2053,6 @@ thefrogpond.org
 bandlinker.com
 soygem.party
 saracean.com
-community.retrospection.xn--q9jyb4c
 szymonnastaly.com
 throwtheproject.com
 stray.video
