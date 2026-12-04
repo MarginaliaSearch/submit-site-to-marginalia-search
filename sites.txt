@@ -440,6 +440,7 @@ shellfish.racing
 farhang.im
 tylenol.goeshard.org
 goeshard.neocities.org
+oldteamspeak.retrospection.jp.net/community/forum/forum.php
 bnw.pages.dev
 forum.bladerunners.net
 propagandahat.com
@@ -594,7 +595,6 @@ bornebeweegt.nl
 adminlibre.org
 rubymaelstrom.com
 beybladeanime.com
-oldrpcg.retrospection.xn--q9jyb4c
 beyond40.codeberg.page
 www.cosmicbagel.com
 itsjake.me
@@ -1275,6 +1275,7 @@ www.iro.umontreal.ca
 irows.ucr.edu
 www.isca-archive.org
 isl.stanford.edu
+oldteamspeak.retrospection.jp.net
 issues.org
 iupress.org
 jamiepietruska.org
@@ -2052,7 +2053,6 @@ thefrogpond.org
 bandlinker.com
 soygem.party
 saracean.com
-community.retrospection.xn--q9jyb4c
 szymonnastaly.com
 throwtheproject.com
 stray.video
