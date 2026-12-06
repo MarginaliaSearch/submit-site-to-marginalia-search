@@ -56,6 +56,8 @@ techdic.ir
 muhammadindar.my.id
 pxlarea.com
 k6.tel
+mauaccounts.net
+merchant.mauaccounts.net
 fundme.cash
 bchnostr.com
 modpro.blog
@@ -135,6 +137,8 @@ forums.debian.org
 zist.digital
 rootaccess.zist.digital
 sbc.compare
+territory.network
+territory.cat
 lainlife.org
 wiki.lainlife.org
 xmpp.lainlife.org
