@@ -2130,6 +2130,7 @@ www.louis-xiv.de
 pokegraph.com
 www.pokebase.net
 www.anne-disney.fr
+rechnify.com
 heleneetlesgarcons.actifforum.com
 www.clubdostory.net
 stan-bdwaltdisney2.blogspot.com
@@ -2174,6 +2175,7 @@ monkic.mk16.de
 theoverlay.ghost.io
 nixfaq.org
 blog.miyuru.lk
+0xfeed.com
 killedbymicrosoft.info
 dn42.jp
 forum.yggdrasil.link
@@ -2235,6 +2237,7 @@ shouldifilteroutput.com
 shouldiblockicmp.com
 jlu5.com
 dn42.g-load.eu
+www.tschoepel.de
 routegraphs.highdef.network
 superdarke.neocities.org
 litew.pages.dev
