@@ -135,6 +135,7 @@ forums.debian.org
 zist.digital
 rootaccess.zist.digital
 sbc.compare
+bemagic.online
 lainlife.org
 wiki.lainlife.org
 xmpp.lainlife.org
@@ -491,6 +492,7 @@ www.angelikavoss.de
 www.friendcompany.com
 annettehimstedtdolls.weebly.com
 barbie-forum.de
+atria.bemagic.online
 barbieinduesseldorf.jimdofree.com
 www.dieschatzkisteimnetz.de
 www.puppen-paradies.info
@@ -880,6 +882,7 @@ www.cs.berkeley.edu
 journalhosting.ucalgary.ca
 leidlmair.at
 stephenwolfram.com
+findareader.bemagic.online
 acshist.scs.illinois.edu
 archive.genocide
 genocide.live
