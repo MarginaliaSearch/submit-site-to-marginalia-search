@@ -82,6 +82,7 @@ wasi.ovh
 wavect.io
 bsd-audit.com
 devitti.bz
+vazouamadoras.com
 hackaday.com
 free100startupleads.com
 octofriends.garden
@@ -334,6 +335,7 @@ oceaniaelects.com
 www.fuerzapatria.org
 burrfectionstore.com
 social.org.mx
+vazouprivacy.com
 stockholm-events.nu
 www.saopauloindependente.net
 uppsala.social
@@ -418,6 +420,7 @@ stuff.strangerthanusual.de
 shatelmobile.ir www.karzar.net
 thecaferobot.com
 opensparta.com
+clubeconteudo.com
 humanphenotypes.org
 newtbytes.cc
 synth-ace.proton.gay
@@ -617,6 +620,7 @@ www.hackerspace.cl
 www.aylett.co.uk
 wronex.com
 strangereons.com
+vazounovinhas.com
 klarbelegt.de
 kanoe.yuuko.eu
 wiki.postmarketos.org
@@ -1816,6 +1820,7 @@ wtfhappened2012.com
 setto.basspistol.com
 paxnion.basspistol.com
 radio.basspistol.com
+vazoutrans.com
 radiofarda.com
 www.hra-news.org
 bitcoin-vps.com
@@ -2296,6 +2301,7 @@ amit.prasad.me
 blog.zorinaq.com
 bloodsweatandsolder.blogspot.com
 boginjr.com
+brazilianleaks.com
 charlesouweland.wordpress.com
 danyk.cz
 trains.com
