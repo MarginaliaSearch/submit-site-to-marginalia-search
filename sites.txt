@@ -1226,6 +1226,7 @@ homepage.mi-ras.ru
 www.hoover.org
 hopl4.sigplan.org
 www.hpcwire.com
+explorewhitedesert.com
 www.hpschd.nu
 www.hsm.ox.ac.uk
 ht0324.github.io
