@@ -130,6 +130,7 @@ www.lmxunlimited.ltd
 natuurlijkwandelenenmeer.nl
 blog.dolfschimmel.nl
 blog.bananahackers.net
+whosponsors.org
 wiki.bananahackers.net
 forums.debian.org
 zist.digital
