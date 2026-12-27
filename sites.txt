@@ -1330,6 +1330,7 @@ lpd.kinr.kyiv.ua
 lup.lub.lu.se
 magazin.pametnaroda.cz
 mail.babylonrevue.cz
+https://subygan.com
 mamluk.spiorad.net
 management-aims.com
 mandel.socialpsychology.org
