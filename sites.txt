@@ -1750,6 +1750,7 @@ keplers-chord.geekgelasia.dev
 puffballfungus.neocities.org
 alexelyukov.ru
 enmkdev.codeberg.page
+bgezer.com
 bhankas.org
 xnacly.me
 dempewolfapps.com
