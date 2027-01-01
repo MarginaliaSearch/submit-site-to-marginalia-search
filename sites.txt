@@ -2222,6 +2222,7 @@ nostalebots.xyz
 42.dnslabs.nl
 denyli.st
 how-did-i-get-here.net
+www.lexcel.ai
 ipv4flagday.net
 www.thomas--schaefer.de
 www.alekseialeinikov.com
